@@ -16,10 +16,32 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/humoyun-saydullayev-977703238">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/humoyun_blog">
+    <img src="https://img.shields.io/badge/Telegram-Blog-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Blog" />
+  </a>
+  <a href="https://www.youtube.com/@humoyunsaydullayev">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://x.com/Humoyun__2002">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://instagram.com/khumoyun_saydullayev">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=100073340626084">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
 ---
 
 ### 👨‍💻 About Me
 
+- 👨‍🏫 **Current Role:** Lecturer at Kimyo International University in Tashkent (KIUT)
 - 🧑🏻‍🎓 **Master's Degree:** Graduated with a Master of Science in Information Systems & Technologies from KIUT
 - 🥇 **Bachelor's Degree:** Graduated with Honours (**Red Diploma / First-Class Distinction**) from KIUT
 - 🤖 **Core Specialization:** **Artificial Intelligence & Deep Learning**, Computer Vision, Remote Sensing & Earth Observation, Reinforcement Learning, and Urban Traffic Simulation (SUMO)
@@ -43,6 +65,14 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
+---
+
+### 🌐 Live Projects
+
+- 🐍 [Python Darslik](https://humoyunsaydullayev.github.io/python-darslik/) — interactive Python course in Uzbek
+- 💻 [Programming I (C & C++)](https://humoyunsaydullayev.github.io/c-cpp-darslik/) — interactive C/C++ course
+- 🧮 [Data Structures & Algorithms](https://humoyunsaydullayev.github.io/data-structures-darslik/) — interactive DSA course
 
 ---
 
