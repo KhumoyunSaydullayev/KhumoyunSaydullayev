@@ -41,7 +41,7 @@
 
 ### 👨‍💻 About Me
 
-- 👨‍🏫 **Current Role:** Teacher at Kimyo International University in Tashkent (KIUT)
+- 👨‍🏫 **Current Role:** Lecturer at Kimyo International University in Tashkent (KIUT)
 - 🧑🏻‍🎓 **Master's Degree:** Graduated with a Master's Degree in Artificial Intelligence from KIUT
 - 🥇 **Bachelor's Degree:** Information Systems Engineering, graduated with Honours (**Red Diploma / First-Class Distinction**) from KIUT
 - 🤖 **Core Specialization:** **Artificial Intelligence & Deep Learning**, Computer Vision, Remote Sensing & Earth Observation, Reinforcement Learning, and Urban Traffic Simulation (SUMO)
