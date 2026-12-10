@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Humoyun Saydullayev 👋</h1>
+<h1 align="center">Hi there, I'm Khumoyun Saydullayev 👋</h1>
 <h3 align="center">AI Engineer | Deep Learning & Computer Vision | Intelligent Systems</h3>
 
 <p align="center">
@@ -41,9 +41,9 @@
 
 ### 👨‍💻 About Me
 
-- 👨‍🏫 **Current Role:** Lecturer at Kimyo International University in Tashkent (KIUT)
-- 🧑🏻‍🎓 **Master's Degree:** Graduated with a Master of Science in Information Systems & Technologies from KIUT
-- 🥇 **Bachelor's Degree:** Graduated with Honours (**Red Diploma / First-Class Distinction**) from KIUT
+- 👨‍🏫 **Current Role:** Teacher at Kimyo International University in Tashkent (KIUT)
+- 🧑🏻‍🎓 **Master's Degree:** Graduated with a Master's Degree in Artificial Intelligence from KIUT
+- 🥇 **Bachelor's Degree:** Information Systems Engineering, graduated with Honours (**Red Diploma / First-Class Distinction**) from KIUT
 - 🤖 **Core Specialization:** **Artificial Intelligence & Deep Learning**, Computer Vision, Remote Sensing & Earth Observation, Reinforcement Learning, and Urban Traffic Simulation (SUMO)
 - 📍 **Location:** Tashkent, Uzbekistan
 - 🚀 **Mission:** Engineering advanced neural architectures and intelligent automation systems to solve complex real-world challenges
@@ -79,7 +79,7 @@
 ### 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=HumoyunSaydullayev&show_icons=true&theme=radical&count_private=true" alt="Humoyun's GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=HumoyunSaydullayev&show_icons=true&theme=radical&count_private=true" alt="Khumoyun's GitHub Stats" />
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=HumoyunSaydullayev&layout=compact&theme=radical&hide=css,blade,scss,html" alt="Top Languages" />
 </p>
 
