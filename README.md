@@ -5,6 +5,9 @@
   <a href="https://myurls.co/humoyun_saydullayev">
     <img src="https://img.shields.io/badge/Portfolio-myurls.co-007ACC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://darskod.github.io/">
+    <img src="https://img.shields.io/badge/Courses-darskod.github.io-2346B0?style=for-the-badge&logo=bookstack&logoColor=white" alt="darskod courses" />
+  </a>
   <a href="https://www.upwork.com/freelancers/~01bcf0b35aa1bb0ee5?mp_source=share">
     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
   </a>
@@ -70,9 +73,12 @@
 
 ### 🌐 Live Projects
 
-- 🐍 [Python Darslik](https://khumoyunsaydullayev.github.io/python-darslik/) — interactive Python course in Uzbek
-- 💻 [Programming I (C & C++)](https://khumoyunsaydullayev.github.io/c-cpp-darslik/) — interactive C/C++ course
-- 🧮 [Data Structures & Algorithms](https://khumoyunsaydullayev.github.io/data-structures-darslik/) — interactive DSA course
+**[darskod.github.io](https://darskod.github.io/)** — my free interactive courses in Uzbek, all in one place:
+
+- 🐍 [Python](https://darskod.github.io/python/) — 15 chapters, code runs in the browser
+- 💻 [C & C++](https://darskod.github.io/c/) — 21 modules with an online compiler and quizzes
+- 🧮 [Data Structures & Algorithms](https://darskod.github.io/ds/) — step-by-step visualizations
+- 📘 [English A1–B1](https://darskod.github.io/ingliz/) — grammar, vocabulary and pronunciation
 
 ---
 
